@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="base" x2="0.85" y2="1">
+      <stop stop-color="#29233F"/>
+      <stop offset=".58" stop-color="#141320"/>
+      <stop offset="1" stop-color="#0B0B11"/>
+    </linearGradient>
+    <linearGradient id="rim" x2=".6" y2="1">
+      <stop stop-color="#8571B4"/>
+      <stop offset="1" stop-color="#332D49"/>
+    </linearGradient>
+    <linearGradient id="stem" x1="0" y1="0" x2=".55" y2="1">
+      <stop stop-color="#8C67DC"/>
+      <stop offset=".42" stop-color="#BEA6FF"/>
+      <stop offset="1" stop-color="#EEE8FF"/>
+    </linearGradient>
+    <linearGradient id="cap">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset=".58" stop-color="#F7F5FF"/>
+      <stop offset="1" stop-color="#D6C7FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="16" stroke="url(#rim)" stroke-width="1.8" fill="url(#base)"/>
+  <path d="M27.5 22H37V46L27.5 52Z" fill="url(#stem)"/>
+  <path d="M27.5 23H37L27.5 30Z" fill="#604399" opacity=".64"/>
+  <path d="M11 16H53L47 24H17Z" fill="url(#cap)"/>
+</svg>
